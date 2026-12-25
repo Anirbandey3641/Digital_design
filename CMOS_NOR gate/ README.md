@@ -21,7 +21,8 @@ Schematic design with DC and transient simulation of a static CMOS NOR gate, Y =
 Input A was swept from 0 to 1.8 V. At A = 0.9 V, Vout = 885.2 mV,
 so the switching threshold is about 0.9 V (VDD/2).
 
-![DC response](images/dcprint.pdf)
+[View DC response (PDF)](Simulation/dcprint.pdf)
+
 
 ### Transient response
 
@@ -35,7 +36,8 @@ so the switching threshold is about 0.9 V (VDD/2).
 All four input combinations match the NOR truth table. A small glitch
 (about 0.2 V, read from the plot) appears near 20 ns, where A rises as B falls.
 
-![Transient response](images/trans_nor.pdf)
+[View Transient response (PDF)](Simulation/trans_nor.pdf)
+
 
 ## Limitations and next steps
 - Propagation delay and power were not measured.
