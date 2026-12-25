@@ -2,7 +2,7 @@
 
 Schematic design with DC and transient simulation of a static CMOS NOR gate, Y = (A + B)'.
 
-![Schematic](images/schematic.png)
+![Schematic](images/nor_gate(cmos).png)
 
 ## Design
 
